@@ -1,0 +1,218 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# ===========================
+# Dependencies
+# ===========================
+/node_modules
+node_modules/
+/.pnp
+.pnp.js
+jspm_packages/
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Keep these for Docker environment
+# .env.development
+# .env.test
+# .env.production
+
+# ===========================
+# Build & Production
+# ===========================
+/build
+/dist
+dist/
+.next/
+.nuxt
+.out
+.output
+.vercel
+.netlify
+
+# ===========================
+# Testing & Coverage
+# ===========================
+/coverage
+coverage/
+*.lcov
+.nyc_output
+.jest
+__tests__/coverage/
+
+# ===========================
+# Cache & Temporary Files
+# ===========================
+*.tsbuildinfo
+.cache
+.parcel-cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+.rollup.cache/
+.swc/
+.turbo/
+.eslintcache
+.stylelintcache
+.npm
+.yarn-integrity
+*.tgz
+tmp/
+temp/
+
+# ===========================
+# Logs
+# ===========================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# ===========================
+# Runtime Data
+# ===========================
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ===========================
+# Package Managers
+# ===========================
+# yarn
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# pnpm
+.pnpm-debug.log*
+
+# npm
+.npm
+package-lock.json
+
+
+
+# ===========================
+# IDE & Editors
+# ===========================
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.history/
+
+# ===========================
+# OS Generated Files
+# ===========================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+
+# ===========================
+# React/Vite Specific
+# ===========================
+# Vite
+.vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# ===========================
+# TypeScript
+# ===========================
+*.tsbuildinfo
+
+# ===========================
+# Storybook
+# ===========================
+.storybook-out
+storybook-static/
+
+# ===========================
+# Misc Tools
+# ===========================
+.grunt
+bower_components/
+.lock-wscript
+build/Release
+.node_repl_history
+
+# ===========================
+# Security & Keys
+# ===========================
+*.pem
+*.key
+.secrets
+
+# ===========================
+# Local Database & Storage
+# ===========================
+*.db
+*.sqlite
+*.sqlite3
+
+# ===========================
+# Debugging
+# ===========================
+.vscode/launch.json
+chrome-profiler-events*.json
+
+# ===========================
+# Project Specific
+# ===========================
+# Add any project-specific ignores here
+/uploads/
+/public/uploads/
+
+# Claude
+.claude
+.Claude
+CLAUDE.md
